@@ -1547,3 +1547,21 @@ Cảnh báo:
 Theo dõi:
   - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
 
+=== 2026-12-18 11:00 — CẦN CHÚ Ý ===
+Chạy: up 5 days, 18 hours, 2 minutes
+Nhiệt: CPU 82°C, vỏ máy 81°C, ổ HDD 34°C | Quạt 3700 RPM
+Tải 5 phút: 5.80 / 4 luồng | I/O wait: 0%
+RAM đang dùng: 1622 / 3796 MB (42%) | Swap: 1607 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.02%
+Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 7% đã dùng, còn trống 407G
+Truy cập từ xa: tmux 1 phiên, AnyDesk active
+Tiến trình RAM cao nhất: node-MainThread 212MB; node-MainThread 190MB; node-MainThread 186MB; claude 175MB; node-MainThread 168MB; 
+Cảnh báo:
+  - Nhiệt CPU 82°C, vượt 80°C. Việc cần làm: kiểm tra quạt và khe thoát khí.
+  - Nhiệt vỏ máy/mainboard 81°C, vượt 70°C. Việc cần làm: kiểm tra thông gió.
+  - CPU bị giảm xung do nóng 148 lần kể từ lần báo cáo trước. Việc cần làm: kiểm tra quạt và khe thoát khí.
+  - Tải trung bình 5 phút (5.80) vượt số luồng CPU (4). Việc cần làm: xem tiến trình nào đang chạy nặng.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
