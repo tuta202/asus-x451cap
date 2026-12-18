@@ -1610,3 +1610,19 @@ Cảnh báo:
 Theo dõi:
   - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
 
+=== 2026-12-18 15:00 — THEO DÕI ===
+Chạy: up 5 days, 22 hours, 1 minute
+Nhiệt: CPU 60°C, vỏ máy 59°C, ổ HDD 40°C | Quạt 2800 RPM
+Tải 5 phút: 1.28 / 4 luồng | I/O wait: 1%
+RAM đang dùng: 1869 / 3796 MB (49%) | Swap: 2947 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.13%
+Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 8% đã dùng, còn trống 403G
+Truy cập từ xa: tmux 1 phiên, AnyDesk active
+Tiến trình RAM cao nhất: next-server 0MB; 2.1.346 154MB; beam.smp 135MB; claude 125MB; glmatrix 82MB; 
+Cảnh báo:
+  (không có)
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+  - Swap đang dùng 2947 MB. Việc cần làm: theo dõi xem con số này có tiếp tục tăng không.
+
