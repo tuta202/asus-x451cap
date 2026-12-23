@@ -1,18 +1,3 @@
-=== 2026-12-15 09:00 — THEO DÕI ===
-Chạy: up 2 days, 16 hours, 2 minutes
-Nhiệt: CPU 55°C, vỏ máy 51°C, ổ HDD 34°C | Quạt 2600 RPM
-Tải 5 phút: 0.08 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1239 / 3796 MB (32%) | Swap: 595 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 6% đã dùng, còn trống 408G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: anydesk 246MB; claude 209MB; 2.1.346 181MB; claude 107MB; glmatrix 82MB; 
-Cảnh báo:
-  (không có)
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-15 10:00 — THEO DÕI ===
 Chạy: up 2 days, 17 hours, 2 minutes
 Nhiệt: CPU 55°C, vỏ máy 52°C, ổ HDD 35°C | Quạt 2700 RPM
@@ -2538,6 +2523,21 @@ Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
 Dung lượng ổ /: 9% đã dùng, còn trống 397G
 Truy cập từ xa: tmux 1 phiên, AnyDesk active
 Tiến trình RAM cao nhất: 2.1.353 181MB; claude 133MB; claude 97MB; glmatrix 85MB; Xorg 59MB; 
+Cảnh báo:
+  (không có)
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-24 02:00 — THEO DÕI ===
+Chạy: up 2 days, 15 hours, 14 minutes
+Nhiệt: CPU 56°C, vỏ máy 50°C, ổ HDD 31°C | Quạt 2700 RPM
+Tải 5 phút: 0.15 / 4 luồng | I/O wait: 2%
+RAM đang dùng: 950 / 3796 MB (25%) | Swap: 631 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
+Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 9% đã dùng, còn trống 397G
+Truy cập từ xa: tmux 1 phiên, AnyDesk active
+Tiến trình RAM cao nhất: 2.1.353 180MB; claude 135MB; claude 97MB; glmatrix 85MB; Xorg 59MB; 
 Cảnh báo:
   (không có)
 Theo dõi:
