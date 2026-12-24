@@ -1,20 +1,3 @@
-=== 2026-12-15 17:00 — CẦN CHÚ Ý ===
-Chạy: up 3 days, 2 minutes
-Nhiệt: CPU 87°C, vỏ máy 86°C, ổ HDD 35°C | Quạt 3700 RPM
-Tải 5 phút: 3.28 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1894 / 3796 MB (49%) | Swap: 1088 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.14%
-Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 7% đã dùng, còn trống 407G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: node-MainThread 416MB; node-MainThread 181MB; node-MainThread 180MB; node-MainThread 178MB; claude 174MB; 
-Cảnh báo:
-  - Nhiệt CPU 87°C, vượt 80°C. Việc cần làm: kiểm tra quạt và khe thoát khí.
-  - Nhiệt vỏ máy/mainboard 86°C, vượt 70°C. Việc cần làm: kiểm tra thông gió.
-  - CPU bị giảm xung do nóng 8164 lần kể từ lần báo cáo trước. Việc cần làm: kiểm tra quạt và khe thoát khí.
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-15 18:00 — CẦN CHÚ Ý ===
 Chạy: up 3 days, 1 hour, 2 minutes
 Nhiệt: CPU 88°C, vỏ máy 87°C, ổ HDD 35°C | Quạt 3600 RPM
@@ -2538,6 +2521,21 @@ Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
 Dung lượng ổ /: 9% đã dùng, còn trống 397G
 Truy cập từ xa: tmux 1 phiên, AnyDesk active
 Tiến trình RAM cao nhất: 2.1.353 180MB; claude 141MB; claude 98MB; glmatrix 85MB; Xorg 59MB; 
+Cảnh báo:
+  (không có)
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-24 10:00 — THEO DÕI ===
+Chạy: up 2 days, 23 hours, 14 minutes
+Nhiệt: CPU 54°C, vỏ máy 52°C, ổ HDD 33°C | Quạt 2700 RPM
+Tải 5 phút: 0.09 / 4 luồng | I/O wait: 0%
+RAM đang dùng: 953 / 3796 MB (25%) | Swap: 631 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
+Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 9% đã dùng, còn trống 397G
+Truy cập từ xa: tmux 1 phiên, AnyDesk active
+Tiến trình RAM cao nhất: 2.1.353 182MB; claude 140MB; claude 98MB; glmatrix 85MB; Xorg 59MB; 
 Cảnh báo:
   (không có)
 Theo dõi:
