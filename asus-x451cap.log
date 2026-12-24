@@ -1,18 +1,3 @@
-=== 2026-12-15 22:00 — THEO DÕI ===
-Chạy: up 3 days, 5 hours, 2 minutes
-Nhiệt: CPU 55°C, vỏ máy 53°C, ổ HDD 33°C | Quạt 2700 RPM
-Tải 5 phút: 0.12 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1121 / 3796 MB (29%) | Swap: 1092 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 7% đã dùng, còn trống 407G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: claude 177MB; 2.1.346 170MB; glmatrix 82MB; claude 62MB; dockerd 34MB; 
-Cảnh báo:
-  (không có)
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-15 23:00 — THEO DÕI ===
 Chạy: up 3 days, 6 hours, 2 minutes
 Nhiệt: CPU 55°C, vỏ máy 53°C, ổ HDD 33°C | Quạt 2800 RPM
@@ -2538,6 +2523,21 @@ Tiến trình RAM cao nhất: chrome 338MB; next-server 0MB; chrome 209MB; 2.1.3
 Cảnh báo:
   - Nhiệt vỏ máy/mainboard 74°C, vượt 70°C. Việc cần làm: kiểm tra thông gió.
   - Tải trung bình 5 phút (4.17) vượt số luồng CPU (4). Việc cần làm: xem tiến trình nào đang chạy nặng.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-24 15:00 — CẦN CHÚ Ý ===
+Chạy: up 3 days, 4 hours, 14 minutes
+Nhiệt: CPU 78°C, vỏ máy 78°C, ổ HDD 38°C | Quạt 3500 RPM
+Tải 5 phút: 3.29 / 4 luồng | I/O wait: 13%
+RAM đang dùng: 1628 / 3796 MB (42%) | Swap: 1336 / 4095 MB | Áp lực bộ nhớ 1 phút: 1.02%
+Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 9% đã dùng, còn trống 397G
+Truy cập từ xa: tmux 1 phiên, AnyDesk active
+Tiến trình RAM cao nhất: next-server 0MB; next-server 0MB; next-server 0MB; 2.1.353 169MB; npm 0MB; 
+Cảnh báo:
+  - Nhiệt vỏ máy/mainboard 78°C, vượt 70°C. Việc cần làm: kiểm tra thông gió.
 Theo dõi:
   - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
 
