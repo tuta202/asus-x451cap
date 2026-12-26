@@ -1,18 +1,3 @@
-=== 2026-12-17 22:13 — CẦN CHÚ Ý ===
-Chạy: up 5 days, 5 hours, 14 minutes
-Nhiệt: CPU 76°C, vỏ máy 73°C, ổ HDD 34°C | Quạt 3500 RPM
-Tải 5 phút: 1.73 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1738 / 3796 MB (45%) | Swap: 1193 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 49% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 7% đã dùng, còn trống 407G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: node-MainThread 287MB; claude 181MB; 2.1.346 180MB; node-MainThread 166MB; npm 0MB; 
-Cảnh báo:
-  - Nhiệt vỏ máy/mainboard 73°C, vượt 70°C. Việc cần làm: kiểm tra thông gió.
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-17 22:19 — CẦN CHÚ Ý ===
 Chạy: up 5 days, 5 hours, 21 minutes
 Nhiệt: CPU 80°C, vỏ máy 79°C, ổ HDD 34°C | Quạt 3600 RPM
@@ -2522,6 +2507,21 @@ Chạy: up 5 days, 5 hours, 14 minutes
 Nhiệt: CPU 53°C, vỏ máy 49°C, ổ HDD 32°C | Quạt 2700 RPM
 Tải 5 phút: 0.16 / 4 luồng | I/O wait: 0%
 RAM đang dùng: 919 / 3796 MB (24%) | Swap: 881 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
+Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 10% đã dùng, còn trống 394G
+Truy cập từ xa: tmux 0 phiên, AnyDesk active
+Tiến trình RAM cao nhất: claude 150MB; glmatrix 85MB; dockerd 52MB; snapd 37MB; systemd-journal 35MB; 
+Cảnh báo:
+  - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-26 17:00 — CẦN CHÚ Ý ===
+Chạy: up 5 days, 6 hours, 14 minutes
+Nhiệt: CPU 53°C, vỏ máy 50°C, ổ HDD 33°C | Quạt 2700 RPM
+Tải 5 phút: 0.12 / 4 luồng | I/O wait: 0%
+RAM đang dùng: 924 / 3796 MB (24%) | Swap: 881 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
 Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
 Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
 Dung lượng ổ /: 10% đã dùng, còn trống 394G
