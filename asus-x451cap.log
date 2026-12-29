@@ -1,18 +1,3 @@
-=== 2026-12-22 12:00 — THEO DÕI ===
-Chạy: up 1 day, 1 hour, 14 minutes
-Nhiệt: CPU 55°C, vỏ máy 51°C, ổ HDD 33°C | Quạt 2600 RPM
-Tải 5 phút: 0.06 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1084 / 3796 MB (28%) | Swap: 573 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 8% đã dùng, còn trống 401G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: 2.1.353 192MB; next-server 0MB; claude 115MB; claude 104MB; npm 0MB; 
-Cảnh báo:
-  (không có)
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-22 13:00 — THEO DÕI ===
 Chạy: up 1 day, 2 hours, 14 minutes
 Nhiệt: CPU 55°C, vỏ máy 51°C, ổ HDD 33°C | Quạt 2700 RPM
@@ -2530,6 +2515,21 @@ Tiến trình RAM cao nhất: system_server 265MB; earchbox:search 215MB; gle.an
 Cảnh báo:
   - Thiếu RAM kéo dài: áp lực bộ nhớ trung bình 1 phút 66.32%. Việc cần làm: đóng bớt phiên Claude, dừng Supabase hoặc Next.js nếu không dùng.
   - Tải trung bình 5 phút (18.51) vượt số luồng CPU (4). Việc cần làm: xem tiến trình nào đang chạy nặng.
+  - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-29 13:00 — CẦN CHÚ Ý ===
+Chạy: up 1 hour, 59 minutes
+Nhiệt: CPU 51°C, vỏ máy 46°C, ổ HDD 36°C | Quạt 2400 RPM
+Tải 5 phút: 0.42 / 4 luồng | I/O wait: 1%
+RAM đang dùng: 819 / 3796 MB (21%) | Swap: 576 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
+Nguồn: đang cắm sạc | Pin: 47% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 12% đã dùng, còn trống 383G
+Truy cập từ xa: tmux 0 phiên, AnyDesk active
+Tiến trình RAM cao nhất: claude 176MB; kdialog 64MB; lxqt-panel 34MB; Xorg 23MB; qterminal 23MB; 
+Cảnh báo:
   - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
 Theo dõi:
   - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
