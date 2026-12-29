@@ -1,18 +1,3 @@
-=== 2026-12-22 11:00 — THEO DÕI ===
-Chạy: up 1 day, 14 minutes
-Nhiệt: CPU 53°C, vỏ máy 51°C, ổ HDD 33°C | Quạt 2600 RPM
-Tải 5 phút: 0.10 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 1080 / 3796 MB (28%) | Swap: 574 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 8% đã dùng, còn trống 401G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: 2.1.353 191MB; next-server 0MB; claude 105MB; claude 101MB; npm 0MB; 
-Cảnh báo:
-  (không có)
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-22 12:00 — THEO DÕI ===
 Chạy: up 1 day, 1 hour, 14 minutes
 Nhiệt: CPU 55°C, vỏ máy 51°C, ổ HDD 33°C | Quạt 2600 RPM
@@ -2531,4 +2516,21 @@ Cảnh báo:
 Theo dõi:
   - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
   - Swap đang dùng 2523 MB. Việc cần làm: theo dõi xem con số này có tiếp tục tăng không.
+
+=== 2026-12-29 12:01 — CẦN CHÚ Ý ===
+Chạy: up 59 minutes
+Nhiệt: CPU 57°C, vỏ máy 56°C, ổ HDD 39°C | Quạt 2900 RPM
+Tải 5 phút: 18.51 / 4 luồng | I/O wait: 90%
+RAM đang dùng: 1600 / 3796 MB (42%) | Swap: 1317 / 4095 MB | Áp lực bộ nhớ 1 phút: 66.32%
+Nguồn: đang cắm sạc | Pin: 47% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 12% đã dùng, còn trống 383G
+Truy cập từ xa: tmux 0 phiên, AnyDesk active
+Tiến trình RAM cao nhất: system_server 265MB; earchbox:search 215MB; gle.android.gms 186MB; android.vending 176MB; claude 165MB; 
+Cảnh báo:
+  - Thiếu RAM kéo dài: áp lực bộ nhớ trung bình 1 phút 66.32%. Việc cần làm: đóng bớt phiên Claude, dừng Supabase hoặc Next.js nếu không dùng.
+  - Tải trung bình 5 phút (18.51) vượt số luồng CPU (4). Việc cần làm: xem tiến trình nào đang chạy nặng.
+  - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
 
