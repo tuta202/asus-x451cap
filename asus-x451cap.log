@@ -1,18 +1,3 @@
-=== 2026-12-23 19:00 — THEO DÕI ===
-Chạy: up 2 days, 8 hours, 14 minutes
-Nhiệt: CPU 55°C, vỏ máy 51°C, ổ HDD 33°C | Quạt 2600 RPM
-Tải 5 phút: 0.13 / 4 luồng | I/O wait: 0%
-RAM đang dùng: 984 / 3796 MB (25%) | Swap: 633 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
-Nguồn: đang cắm sạc | Pin: 43% so với thiết kế, 374 chu kỳ sạc
-Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
-Dung lượng ổ /: 9% đã dùng, còn trống 397G
-Truy cập từ xa: tmux 1 phiên, AnyDesk active
-Tiến trình RAM cao nhất: 2.1.353 184MB; claude 134MB; claude 99MB; glmatrix 85MB; Xorg 59MB; 
-Cảnh báo:
-  (không có)
-Theo dõi:
-  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
-
 === 2026-12-23 20:00 — THEO DÕI ===
 Chạy: up 2 days, 9 hours, 14 minutes
 Nhiệt: CPU 55°C, vỏ máy 52°C, ổ HDD 33°C | Quạt 2600 RPM
@@ -2529,6 +2514,21 @@ Nguồn: đang cắm sạc | Pin: 47% so với thiết kế, 374 chu kỳ sạc
 Dung lượng ổ /: 10% đã dùng, còn trống 394G
 Truy cập từ xa: tmux 0 phiên, AnyDesk active
 Tiến trình RAM cao nhất: claude 209MB; claude 176MB; dockerd 50MB; fwupd 33MB; containerd 33MB; 
+Cảnh báo:
+  - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
+Theo dõi:
+  - Ổ có 904 sector đang chờ, không tăng so với lần trước. Việc cần làm: sao lưu định kỳ; nếu lần sau số này tăng thì thay ổ.
+
+=== 2026-12-30 20:00 — CẦN CHÚ Ý ===
+Chạy: up 1 day, 8 hours, 59 minutes
+Nhiệt: CPU 50°C, vỏ máy 44°C, ổ HDD 32°C | Quạt 2400 RPM
+Tải 5 phút: 0.00 / 4 luồng | I/O wait: 0%
+RAM đang dùng: 976 / 3796 MB (25%) | Swap: 733 / 4095 MB | Áp lực bộ nhớ 1 phút: 0.00%
+Nguồn: đang cắm sạc | Pin: 47% so với thiết kế, 374 chu kỳ sạc
+Ổ HDD: SMART PASSED, sector đang chờ 904, sector đã thay thế 696, lỗi không sửa được 0
+Dung lượng ổ /: 10% đã dùng, còn trống 394G
+Truy cập từ xa: tmux 0 phiên, AnyDesk active
+Tiến trình RAM cao nhất: claude 208MB; claude 175MB; dockerd 50MB; fwupd 33MB; containerd 33MB; 
 Cảnh báo:
   - Không có phiên tmux nào, có thể mất điều khiển Claude từ xa. Việc cần làm: mở lại phiên tmux.
 Theo dõi:
